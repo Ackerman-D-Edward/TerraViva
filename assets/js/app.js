@@ -16,6 +16,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const navClose = document.querySelector("[data-nav-close]");
+  if (navClose && nav) {
+    navClose.addEventListener("click", () => {
+      nav.dataset.open = "false";
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
   for (const form of document.querySelectorAll("[data-local-form]")) {
     const status = form.querySelector("[data-form-status]");
     const submit = form.querySelector("button[type='submit']");

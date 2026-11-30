@@ -384,7 +384,7 @@ a {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-image: url("https://images.unsplash.com/photo-1665053525543-7bfb02e215a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU4NzEzNjh8&ixlib=rb-4.1.0&q=80&w=1080");
+  background-image: url("../images/paisagem-estrada-montanhas.png");
   background-size: cover;
   background-position: center;
   content: "";
@@ -656,6 +656,36 @@ a {
     border-bottom: 1px solid var(--line);
   }
 
+  /* Botão de fechar no menu mobile overlay */
+  .nav-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    color: var(--text-primary);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 60;
+  }
+
+  .nav-close:hover {
+    background-color: var(--ground);
+  }
+
+  .nav-close svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
   .header-actions {
     gap: 10px;
   }
@@ -676,14 +706,22 @@ a {
   }
 
   .hero {
-    min-height: 520px;
+    min-height: auto;
     padding: 56px 16px 40px;
+    background-color: var(--ink);
+    color: var(--text-inverse);
+  }
+
+  /* Remover imagem de fundo do hero em mobile — apenas texto */
+  .hero::before,
+  .hero::after {
+    display: none;
   }
 
   .hero-title {
-    font-size: clamp(36px, 10vw, 56px);
-    line-height: 1.05;
-    max-width: 17ch;
+    font-size: clamp(32px, 9vw, 48px);
+    line-height: 1.1;
+    max-width: 100%;
   }
 
   .hero .lead {
