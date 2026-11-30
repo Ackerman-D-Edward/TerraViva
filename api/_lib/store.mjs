@@ -5,7 +5,7 @@ import { Redis } from "@upstash/redis";
 import { HttpError } from "./http.mjs";
 
 const root = dirname(dirname(dirname(fileURLToPath(import.meta.url))));
-const PREFIX = process.env.TERRAVIVA_REDIS_PREFIX || "terraviva";
+const PREFIX = process.env.JMS_AGROCONECTA_REDIS_PREFIX || "jms-agroconecta";
 let redis = null;
 
 export function hasRedis() {

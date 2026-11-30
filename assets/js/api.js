@@ -3,7 +3,7 @@ export function apiBase() {
 }
 
 function panelToken() {
-  try { return localStorage.getItem("terraviva:panel-token") || ""; } catch { return ""; }
+  try { return localStorage.getItem("jms-agroconecta:panel-token") || ""; } catch { return ""; }
 }
 
 async function request(path, options = {}) {

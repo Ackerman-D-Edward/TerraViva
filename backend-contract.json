@@ -7,7 +7,7 @@
     "UPSTASH_REDIS_REST_TOKEN": "Upstash Redis REST token; Vercel env, no secret in repo",
     "KV_REST_API_URL": "optional fallback if provided by integration",
     "KV_REST_API_TOKEN": "optional fallback if provided by integration",
-    "TERRAVIVA_REDIS_PREFIX": "default terraviva",
+    "JMS_AGROCONECTA_REDIS_PREFIX": "default jms-agroconecta",
     "PANEL_TOKEN": "optional; when set require Authorization Bearer or x-panel-token for /api/panel/*",
     "CORS_ORIGIN": "default *; set deployed origin",
     "PORT": "local server.mjs default 8124"
@@ -34,5 +34,5 @@
   },
   "contactPayload": { "nome": "string", "empresa": "string?", "email": "string", "telefone": "string", "servico": "Consultoria agrícola|Engenharia rural|Produção agrícola|Estudos agrícolas|Gestão de propriedades|Agronegócio", "area": "string?", "localizacao": "string?", "mensagem": "string?", "consent": true },
   "articlePayload": { "title": "string", "slug": "string?", "category": "string?", "status": "Publicado|Rascunho|Agendado", "author": "string?", "date": "string?", "views": 0, "readTime": "string?", "excerpt": "string?", "body": "string?" },
-  "frontend": "assets/js/api.js apiGet/apiPost/apiPatch/apiDelete; data-endpoint forms; data-filter-source panel; PANEL_TOKEN localStorage terraviva:panel-token for Painel"
+  "frontend": "assets/js/api.js apiGet/apiPost/apiPatch/apiDelete; data-endpoint forms; data-filter-source panel; PANEL_TOKEN localStorage jms-agroconecta:panel-token for Painel"
 }

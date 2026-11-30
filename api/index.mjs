@@ -37,7 +37,7 @@ export default async function handler(req, res) {
     // ===== PUBLIC =====
     if (pathname === "/api/health") {
       const hasRedis = Boolean(process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL);
-      return ok(res, { ok: true, service: "TerraViva API", runtime: "Vercel Functions Node.js", storage: hasRedis ? "upstash-redis" : "seed-read-only", panelAuth: Boolean(process.env.PANEL_TOKEN) });
+      return ok(res, { ok: true, service: "JMS-Agroconecta API", runtime: "Vercel Functions Node.js", storage: hasRedis ? "upstash-redis" : "seed-read-only", panelAuth: Boolean(process.env.PANEL_TOKEN) });
     }
 
     if (pathname === "/api/site") {
@@ -149,7 +149,7 @@ export default async function handler(req, res) {
           category: clean(body.category || body.categoria, 120) || "Gestão agrícola",
           status,
           author: clean(body.author || body.autor, 160) || "Amélia Nhantumbo",
-          date: clean(body.date || body.data, 40) || new Date().toLocaleDateString("pt-PT"),
+          date: clean(body.date || body.data, 40) || new Date().toLocaleDateString("pt-AO"),
           views: Number.isFinite(Number(body.views)) ? Number(body.views) : 0,
           readTime: clean(body.readTime, 60),
           excerpt: clean(body.excerpt || body.resumo, 1000),

@@ -19,7 +19,25 @@
     "font-display": "Instrument Serif",
     "font-body": "Hanken Grotesk",
     "font-mono": "IBM Plex Mono",
-    "cta-sub": "#233A25"
+    "cta-sub": "#233A25",
+    "space-3": "12px",
+    "space-4": "16px",
+    "radius-sm": "2px",
+    "radius-md": "4px"
+  },
+  "breakpoints": {
+    "mobile": "max-width 390px",
+    "tablet": "min-width 391px max-width 768px",
+    "desktop": "min-width 769px"
+  },
+  "mobile": {
+    "menu": "overlay slide from right with hamburger icon, aria-expanded, data-nav-toggle",
+    "hero": "background image + text overlay, reduced min-height",
+    "gridCards": "1 column mobile, 2 columns tablet",
+    "tables": "horizontal scroll on mobile",
+    "images": "max-width 100%, height auto, display block",
+    "fonts": "reduced sizes on mobile",
+    "spacing": "reduced padding/gap on mobile"
   },
   "components": {
     "Header": "built",

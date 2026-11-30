@@ -1,10 +1,10 @@
 [
-  { "id": "regadio-chokwe", "meta": "GAZA · 2022", "title": "Regadio de Chókwè — 480 ha de arroz", "detail": "480 ha · Arroz irrigado · Rega por gravidade", "category": "Rega e drenagem" },
-  { "id": "horticultura-boane", "meta": "MAPUTO · 2024", "title": "Horticultura de Boane", "detail": "120 ha · Tomate e pimento · Gota-a-gota", "category": "Horticultura" },
-  { "id": "nhamatanda-cereais", "meta": "SOFALA · 2023", "title": "Nhamatanda Cereais", "detail": "950 ha · Milho e soja · Sequeiro", "category": "Cereais" },
-  { "id": "pomar-gurue", "meta": "ZAMBÉZIA · 2021", "title": "Pomar de Gurué", "detail": "300 ha · Banana e citrinos", "category": "Fruticultura" },
-  { "id": "arroz-nicoadala", "meta": "ZAMBÉZIA · 2020", "title": "Arroz de Nicoadala", "detail": "260 ha · Arroz · Rega por alagamento", "category": "Cereais" },
-  { "id": "estufas-matola", "meta": "MAPUTO · 2025", "title": "Estufas da Matola", "detail": "4 ha · Horticultura protegida", "category": "Horticultura" },
-  { "id": "pecuaria-marracuene", "meta": "MAPUTO · 2019", "title": "Pecuária de Marracuene", "detail": "640 ha · Pecuária integrada · Pastagem melhorada", "category": "Pecuária integrada" },
-  { "id": "citrinos-nampula", "meta": "NAMPULA · 2024", "title": "Citrinos de Nampula", "detail": "1 200 ha · Citrinos · Gota-a-gota", "category": "Fruticultura" }
+  { "id": "regadio-huambo", "meta": "HUAMBO · 2022", "title": "Regadio de Huambo — 480 ha de arroz", "detail": "480 ha · Arroz irrigado · Rega por gravidade · (assumed)", "category": "Rega e drenagem", "assumed": true },
+  { "id": "horticultura-benguela", "meta": "BENGUELA · 2024", "title": "Horticultura de Benguela", "detail": "120 ha · Tomate e pimento · Gota-a-gota · (assumed)", "category": "Horticultura", "assumed": true },
+  { "id": "kwanza-sul-cereais", "meta": "KWANZA SUL · 2023", "title": "Kwanza Sul Cereais", "detail": "950 ha · Milho e soja · Sequeiro · (assumed)", "category": "Cereais", "assumed": true },
+  { "id": "pomar-malanje", "meta": "MALANJE · 2021", "title": "Pomar de Malanje", "detail": "300 ha · Banana e citrinos · (assumed)", "category": "Fruticultura", "assumed": true },
+  { "id": "arroz-moxico", "meta": "MOXICO · 2020", "title": "Arroz de Moxico", "detail": "260 ha · Arroz · Rega por alagamento · (assumed)", "category": "Cereais", "assumed": true },
+  { "id": "estufas-luanda", "meta": "LUANDA · 2025", "title": "Estufas da Luanda", "detail": "4 ha · Horticultura protegida · (assumed)", "category": "Horticultura", "assumed": true },
+  { "id": "pecuaria-bengo", "meta": "BENGO · 2019", "title": "Pecuária de Bengo", "detail": "640 ha · Pecuária integrada · Pastagem melhorada · (assumed)", "category": "Pecuária integrada", "assumed": true },
+  { "id": "citrinos-huila", "meta": "HUÍLA · 2024", "title": "Citrinos de Huíla", "detail": "1 200 ha · Citrinos · Gota-a-gota · (assumed)", "category": "Fruticultura", "assumed": true }
 ]

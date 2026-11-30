@@ -74,4 +74,4 @@ createServer(async (req, res) => {
     console.error(error);
     send(res, 500, { ok: false, error: "Erro interno", details: process.env.NODE_ENV === "development" ? String(error) : undefined });
   }
-}).listen(port, () => console.log(`TerraViva http://127.0.0.1:${port}`));
+}).listen(port, () => console.log(`JMS-Agroconecta http://127.0.0.1:${port}`));

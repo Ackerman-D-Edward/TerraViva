@@ -1,6 +1,6 @@
 [
-  { "name": "Eng.ª Amélia Nhantumbo", "role": "Directora Técnica", "bio": "Engenheira agrónoma, ISA/UEM. 17 anos em planeamento de explorações e culturas de rendimento." },
-  { "name": "Eng. Rui Machava", "role": "Chefe de Engenharia Rural", "bio": "Hidráulica agrícola. Responsável por 6 400 ha de sistemas de rega projectados." },
-  { "name": "Dra. Sofia Bila", "role": "Solos e Fertilidade", "bio": "Doutoramento em ciência do solo. Coordena análises, correcções e ensaios de campo." },
-  { "name": "Eng. Tomás Wetela", "role": "Gestão de Explorações", "bio": "Economia agrária. Administra propriedades por conta de investidores em Nampula." }
+  { "name": "Equipa técnica JMS-Agroconecta", "role": "Directora Técnica (assumed)", "bio": "Engenharia agrónoma. Planeamento de explorações e culturas de rendimento. Nomes/dados a confirmar." },
+  { "name": "Engenharia Rural JMS-Agroconecta", "role": "Chefe de Engenharia Rural (assumed)", "bio": "Hidráulica agrícola. Sistemas de rega. Dados a confirmar." },
+  { "name": "Solos e Fertilidade JMS-Agroconecta", "role": "Solos e Fertilidade (assumed)", "bio": "Ciência do solo. Análises, correcções e ensaios de campo. Dados a confirmar." },
+  { "name": "Gestão de Explorações JMS-Agroconecta", "role": "Gestão de Explorações (assumed)", "bio": "Economia agrária. Administração de propriedades. Dados a confirmar." }
 ]
