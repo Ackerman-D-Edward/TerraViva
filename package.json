@@ -9,8 +9,7 @@
     "build": "npm run check:js && npm run build:css",
     "build:css": "tailwindcss -i assets/css/tailwind.css -o assets/css/tailwind.built.css",
     "check:js": "node scripts/check-js.mjs",
-    "check": "npm run build",
-    "vercel-build": "npm run build"
+    "check": "npm run build"
   },
   "dependencies": {
     "@upstash/redis": "^1.38.0"
