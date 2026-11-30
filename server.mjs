@@ -2,9 +2,9 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
+import apiHandler from "./api/index.mjs";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
-const apiRoot = join(root, "api");
 const port = Number(process.env.PORT || 8124);
 
 const mime = {
@@ -45,22 +45,10 @@ async function readBody(req) {
   try { return JSON.parse(raw); } catch { return raw; }
 }
 
-async function api(req, res, pathname) {
-  const parts = pathname.replace(/^\/api\//, "").split("/").filter(Boolean).map(decodeURIComponent);
-  let file = join(apiRoot, ...parts) + ".mjs";
-  let params = {};
-  try { await readFile(file); }
-  catch {
-    if (parts.length >= 1) {
-      const dynamic = join(apiRoot, ...parts.slice(0, -1), `[${parts.length > 1 ? (parts[0] === "panel" && parts[1] === "articles" ? "id" : "slug") : "slug"}]`) + ".mjs";
-      try { await readFile(dynamic); file = dynamic; params = { [parts.length > 1 ? (parts[0] === "panel" && parts[1] === "articles" ? "id" : "slug") : "slug"]: parts.at(-1) }; } catch { send(res, 404, { ok: false, error: "API nao encontrada" }); return; }
-    } else { send(res, 404, { ok: false, error: "API nao encontrada" }); return; }
-  }
-
-  req.query = { ...Object.fromEntries(new URL(req.url, `http://localhost:${port}`).searchParams), ...params };
+async function api(req, res) {
+  req.query = Object.fromEntries(new URL(req.url, `http://localhost:${port}`).searchParams);
   req.body = await readBody(req);
-  const mod = await import(`${new URL(`file:///${file.replaceAll("\\", "/")}`).href}?t=${Date.now()}`);
-  await mod.default(req, response(res));
+  await apiHandler(req, response(res));
 }
 
 async function staticFile(res, pathname) {

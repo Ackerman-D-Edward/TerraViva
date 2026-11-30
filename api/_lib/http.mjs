@@ -33,21 +33,13 @@ export class HttpError extends Error {
 }
 
 export function handleError(res, error) {
-  if (error instanceof HttpError || (typeof error?.status === "number" && error.status >= 400 && error.status < 600)) {
-    return json(res, error.status, { ok: false, error: error.message, details: error.details });
-  }
+  if (error instanceof HttpError) return json(res, error.status, { ok: false, error: error.message, details: error.details });
   console.error(error);
   return json(res, 500, { ok: false, error: "Erro interno", details: process.env.NODE_ENV === "development" ? String(error) : undefined });
 }
 
-export function methodOnly(req, methods) {
-  if (req.method === "OPTIONS") return true;
-  if (!methods.includes(req.method)) throw new HttpError(405, "Metodo nao permitido", { allowed: methods });
-  return false;
-}
-
 export function noOptions(req, res, methods) {
-  if (methodOnly(req, methods)) {
+  if (req.method === "OPTIONS") {
     setCors(res);
     res.status(204).end();
     return true;
