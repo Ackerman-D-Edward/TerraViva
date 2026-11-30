@@ -1,0 +1,13 @@
+{
+  "name": "TerraViva AgroSolutions",
+  "legalName": "TerraViva AgroSolutions, Lda.",
+  "language": "pt",
+  "email": "geral@terraviva.co.mz",
+  "phone": "+258 84 412 0030",
+  "officePhone": "+258 21 490 220",
+  "whatsapp": "+258 84 412 0030",
+  "address": "Av. Marginal, 245 — 4.º andar, Maputo, Moçambique",
+  "nif": "400 812 337",
+  "provinces": ["Maputo", "Gaza", "Sofala", "Manica", "Tete", "Nampula"],
+  "fieldOffices": ["Chókwè (Gaza)", "Nampula"]
+}

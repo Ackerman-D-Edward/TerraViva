@@ -1,0 +1,57 @@
+{
+  "source": "C:\\laragon\\www\\untitled\\untitled.pen",
+  "tool": "pen.dev pencil MCP; file untitled.pen; canvas Design System; canvas not modified",
+  "naming": "CSS custom property names as written in pen.dev variables, kept exactly; `$name` maps to `var(--name)`; no renaming; CSS vars in `:root`; Tailwind CSS v4 `@import \"tailwindcss\"`; no-build `@tailwindcss/browser` fallback + `@tailwindcss/cli` build; no inline styles; no loose hex outside token definitions/canvas docs",
+  "synced": "2026-11-30",
+  "tokens": {
+    "ink": "#101C15",
+    "ink-soft": "#1B2A21",
+    "ground": "#F2F3ED",
+    "surface": "#FFFFFF",
+    "line": "#D7DACD",
+    "line-dark": "#2C3C31",
+    "text-primary": "#122019",
+    "text-secondary": "#59685E",
+    "text-inverse": "#F2F3ED",
+    "text-inverse-soft": "#A6B4A9",
+    "accent": "#C8E45B",
+    "accent-deep": "#2F6B4E",
+    "font-display": "Instrument Serif",
+    "font-body": "Hanken Grotesk",
+    "font-mono": "IBM Plex Mono",
+    "cta-sub": "#233A25"
+  },
+  "components": {
+    "Header": "built",
+    "CTA Band": "built",
+    "Button Primary": "built",
+    "Button Outline": "built",
+    "Button Inverse": "built",
+    "Button Outline Light": "built",
+    "Footer": "built"
+  },
+  "outputs": {
+    "DESIGN.md": "C:\\laragon\\www\\TerraViva\\DESIGN.md",
+    "css": "C:\\laragon\\www\\TerraViva\\assets\\css\\styles.css",
+    "tailwindSource": "C:\\laragon\\www\\TerraViva\\assets\\css\\tailwind.css",
+    "tailwindBuilt": "C:\\laragon\\www\\TerraViva\\assets\\css\\tailwind.built.css",
+    "js": "C:\\laragon\\www\\TerraViva\\assets\\js\\app.js",
+    "pages": [
+      "index.html",
+      "sobre-nos.html",
+      "servicos.html",
+      "projectos.html",
+      "conhecimento.html",
+      "contactos.html",
+      "painel.html",
+      "artigo.html",
+      "design-system.html"
+    ]
+  },
+  "checks": {
+    "node": "node --check assets/js/app.js",
+    "tailwind": "tailwindcss -i assets/css/tailwind.css -o assets/css/tailwind.built.css",
+    "browser": "Lighthouse accessibility/best-practices/seo 1/1/1 per screen; console clean; no horizontal overflow in available viewport; no inline styles; screenshot cannot be inspected by model",
+    "backend": "none; no real form submission; no real auth; no real map; no pen.dev save"
+  }
+}

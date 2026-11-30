@@ -1,0 +1,38 @@
+{
+  "runtime": "Vercel Serverless Functions Node.js",
+  "framework": "static HTML + Tailwind v4 + JS; no Next.js required",
+  "storage": "@upstash/redis",
+  "env": {
+    "UPSTASH_REDIS_REST_URL": "Upstash Redis REST URL; Vercel Marketplace env, no secret in repo",
+    "UPSTASH_REDIS_REST_TOKEN": "Upstash Redis REST token; Vercel env, no secret in repo",
+    "KV_REST_API_URL": "optional fallback if provided by integration",
+    "KV_REST_API_TOKEN": "optional fallback if provided by integration",
+    "TERRAVIVA_REDIS_PREFIX": "default terraviva",
+    "PANEL_TOKEN": "optional; when set require Authorization Bearer or x-panel-token for /api/panel/*",
+    "CORS_ORIGIN": "default *; set deployed origin",
+    "PORT": "local server.mjs default 8124"
+  },
+  "endpoints": {
+    "GET /api/health": "service + storage + panelAuth",
+    "GET /api/site": "site data",
+    "GET /api/services": "services seed/Redis",
+    "GET /api/projects": "projects seed/Redis",
+    "GET /api/team": "team seed/Redis",
+    "GET /api/articles": "articles; ?status=Publicado",
+    "GET /api/articles/:slug": "article by slug/id",
+    "POST /api/contact": "requires nome,email,telefone,servico,consent; stores contact; no real email",
+    "POST /api/newsletter": "requires email; stores subscriber; no real email",
+    "GET /api/panel/articles": "requires PANEL_TOKEN if set; ?status",
+    "POST /api/panel/articles": "requires Redis + PANEL_TOKEN if set; create article",
+    "GET /api/panel/articles/:id": "article",
+    "PATCH /api/panel/articles/:id": "partial update; PUT alias",
+    "PUT /api/panel/articles/:id": "update alias",
+    "DELETE /api/panel/articles/:id": "delete",
+    "GET /api/panel/contacts": "list contacts; requires Redis",
+    "GET /api/panel/newsletter": "list subscribers; requires Redis",
+    "GET /api/panel/kpis": "base kpis + counts"
+  },
+  "contactPayload": { "nome": "string", "empresa": "string?", "email": "string", "telefone": "string", "servico": "Consultoria agrícola|Engenharia rural|Produção agrícola|Estudos agrícolas|Gestão de propriedades|Agronegócio", "area": "string?", "localizacao": "string?", "mensagem": "string?", "consent": true },
+  "articlePayload": { "title": "string", "slug": "string?", "category": "string?", "status": "Publicado|Rascunho|Agendado", "author": "string?", "date": "string?", "views": 0, "readTime": "string?", "excerpt": "string?", "body": "string?" },
+  "frontend": "assets/js/api.js apiGet/apiPost/apiPatch/apiDelete; data-endpoint forms; data-filter-source panel; PANEL_TOKEN localStorage terraviva:panel-token for Painel"
+}
