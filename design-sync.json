@@ -40,13 +40,12 @@
     "spacing": "reduced padding/gap on mobile"
   },
   "components": {
-    "Header": "built",
-    "CTA Band": "built",
-    "Button Primary": "built",
-    "Button Outline": "built",
-    "Button Inverse": "built",
-    "Button Outline Light": "built",
-    "Footer": "built"
+    "Header": "drawn",
+    "CTA Band": "drawn",
+    "Button Primary": "drawn",
+    "Button Outline": "drawn",
+    "Button Inverse": "drawn",
+    "Footer": "drawn"
   },
   "outputs": {
     "DESIGN.md": "C:\\laragon\\www\\TerraViva\\DESIGN.md",
@@ -56,10 +55,8 @@
     "js": "C:\\laragon\\www\\TerraViva\\assets\\js\\app.js",
     "pages": [
       "index.html",
-      "sobre-nos.html",
       "servicos.html",
       "projectos.html",
-      "conhecimento.html",
       "contactos.html",
       "painel.html",
       "artigo.html",
