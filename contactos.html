@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-AO" class="h-full">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JMS-Agroconecta — Contactos</title>
+    <meta name="description" content="Contacte a JMS-Agroconecta para consultoria agrícola, engenharia rural e gestão de explorações em Angola.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Instrument+Serif:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body class="page min-h-full">
+    <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-[var(--surface)] focus:p-3" href="#main">Saltar para o conteúdo</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="JMS-Agroconecta">
+        <span class="brand-mark" aria-hidden="true"><img src="https://unpkg.com/lucide-static@latest/icons/sprout.svg" alt="" width="18" height="18"></span>
+        <span class="wordmark"><span class="wordmark-name">JMS-Agroconecta</span><span class="wordmark-descriptor">ANGOLA</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="projectos.html">Projectos</a>
+        <a href="contactos.html" aria-current="page">Contactos</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+244935250057">+244 935 250 057</a>
+        <a class="btn btn-primary" href="contactos.html">Pedir proposta</a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="section section-ground contact-hero" aria-labelledby="contact-hero-title">
+        <p class="eyebrow">CONTACTOS</p>
+        <h1 class="hero-title hero-title-dark" id="contact-hero-title">Vamos falar do seu projecto.</h1>
+        <p class="lead hero-lead-dark">Conte-nos o que pretende fazer e respondemos com o próximo passo certo.</p>
+      </section>
+
+      <section class="section section-surface contact-form-section" aria-labelledby="form-title">
+        <div class="contact-layout">
+          <div class="contact-form-wrap">
+            <h2 class="form-title" id="form-title">Pedido de consultoria</h2>
+            <p class="form-required-note">* obrigatório</p>
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="field-group">
+                <label class="field-label" for="nome">NOME COMPLETO *</label>
+                <input class="field" id="nome" name="nome" type="text" required autocomplete="name" aria-describedby="nome-error"><p class="field-error" id="nome-error" aria-live="polite"></p>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="empresa">EMPRESA / COOPERATIVA</label>
+                <input class="field" id="empresa" name="empresa" type="text" autocomplete="organization">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="email">EMAIL *</label>
+                <input class="field" id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-error"><p class="field-error" id="email-error" aria-live="polite"></p>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="telefone">TELEFONE / WHATSAPP *</label>
+                <input class="field" id="telefone" name="telefone" type="tel" required autocomplete="tel" aria-describedby="telefone-error"><p class="field-error" id="telefone-error" aria-live="polite"></p>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="servico">SERVIÇO PRETENDIDO *</label>
+                <select class="field" id="servico" name="servico" required aria-describedby="servico-error">
+                  <option value="">Seleccionar</option>
+                  <option>Consultoria agrícola</option>
+                  <option>Engenharia rural</option>
+                  <option>Produção agrícola</option>
+                  <option>Estudos agrícolas</option>
+                  <option>Gestão de propriedades</option>
+                  <option>Agronegócio</option>
+                </select>
+                <p class="field-error" id="servico-error" aria-live="polite"></p>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="area">ÁREA DA EXPLORAÇÃO</label>
+                <input class="field" id="area" name="area" type="text">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="localizacao">LOCALIZAÇÃO DO TERRENO</label>
+                <input class="field" id="localizacao" name="localizacao" type="text">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="mensagem">O QUE PRETENDE FAZER</label>
+                <textarea class="field field-textarea" id="mensagem" name="mensagem" rows="4" aria-describedby="mensagem-error"></textarea><p class="field-error" id="mensagem-error" aria-live="polite"></p>
+              </div>
+              <label class="consent-row" for="consentimento">
+                <input class="consent-checkbox" id="consentimento" name="consentimento" type="checkbox" required aria-describedby="consentimento-error">
+                <span class="consent-label">Autorizo o contacto da JMS-Agroconecta e o tratamento dos dados para efeitos de resposta a este pedido.</span>
+              </label>
+              <p class="field-error consent-error" id="consentimento-error" aria-live="polite"></p>
+              <button class="btn btn-inverse-dark-solid" type="submit">Enviar pedido</button>
+              <p class="form-privacy-note">Os dados não são partilhados com terceiros.</p>
+              <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-aside" aria-label="Contactos directos">
+            <div class="contact-card contact-card-dark">
+              <p class="contact-card-eyebrow">WHATSAPP DIRECTO</p>
+              <p class="contact-card-phone">+244 935 250 057</p>
+              <p class="contact-card-hours">Segunda a sexta, 07h30 — 17h00.<br>Resposta em menos de 2 horas úteis.</p>
+            </div>
+            <div class="contact-card">
+              <p class="contact-info-label">SEDE</p>
+              <p class="contact-info-value">Huíla, Lubango, comuna de Lubango, Bairro Lucrecia, Rua Anibal de Melo, casa n.º 23 (centro comercial Millennium), Angola</p>
+              <p class="contact-info-label">TELEFONE</p>
+              <p class="contact-info-value"><a href="tel:+244935250057">+244 935 250 057</a></p>
+              <p class="contact-info-label">EMAIL</p>
+              <p class="contact-info-value"><a href="mailto:a@agroconect.farm">a@agroconect.farm</a></p>
+              <p class="contact-info-label">ESCRITÓRIOS DE CAMPO</p>
+              <p class="contact-info-value">Huambo  ·  Huíla</p>
+            </div>
+            <div class="contact-card">
+              <h3 class="contact-card-title">O que acontece a seguir</h3>
+              <p class="contact-step">01 — Recebemos o seu pedido e analisamos o contexto.</p>
+              <p class="contact-step">02 — Um técnico entra em contacto em 24h úteis.</p>
+              <p class="contact-step">03 — Enviamos proposta com escopo, prazo e orçamento.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-ground contact-location" aria-labelledby="location-title">
+        <p class="eyebrow">COMO CHEGAR</p>
+        <h2 class="section-title" id="location-title">Visite-nos em Lubango.</h2>
+        <p class="lead contact-address">Huíla, Lubango, comuna de Lubango, Bairro Lucrecia, Rua Anibal de Melo, casa n.º 23 (centro comercial Millennium), Angola</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="https://unpkg.com/lucide-static@latest/icons/sprout.svg" alt="" width="18" height="18"></span><span class="wordmark"><span class="wordmark-name">JMS-Agroconecta</span><span class="wordmark-descriptor">ANGOLA</span></span></a>
+          <p>Consultoria agrícola, engenharia rural e gestão de explorações. Trabalhamos com produtores, cooperativas e investidores em Angola.</p>
+          <p><a href="mailto:a@agroconect.farm">a@agroconect.farm</a></p>
+        </div>
+        <nav class="footer-col" aria-label="Serviços"><h2 class="footer-title">SERVIÇOS</h2><ul class="footer-list"><li>Consultoria agrícola</li><li>Engenharia rural</li><li>Produção agrícola</li><li>Estudos agrícolas</li><li>Gestão de propriedades</li><li>Agronegócio</li></ul></nav>
+        <nav class="footer-col" aria-label="Empresa"><h2 class="footer-title">EMPRESA</h2><ul class="footer-list"><li><a href="projectos.html">Projectos</a></li><li><span>Carreiras</span></li><li><a href="contactos.html">Contactos</a></li></ul></nav>
+        <div class="footer-col"><h2 class="footer-title">SEDE</h2><ul class="footer-list"><li>Huíla, Lubango, Angola</li><li><a href="tel:+244935250057">+244 935 250 057</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 JMS-Agroconecta  ·  NIF 5003777669</span><span>Política de privacidade  ·  Termos de serviço</span></div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

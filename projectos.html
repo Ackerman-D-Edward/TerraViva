@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-AO" class="h-full">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JMS-Agroconecta — Projectos</title>
+    <meta name="description" content="Projectos agrícolas acompanhados pela JMS-Agroconecta em seis províncias de Angola.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Instrument+Serif:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body class="page min-h-full">
+    <a class="sr-only focus:not-sr-only focus:absolute focus:z-[60] focus:bg-[var(--surface)] focus:p-3" href="#main">Saltar para o conteúdo</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="JMS-Agroconecta">
+        <span class="brand-mark" aria-hidden="true"><img src="https://unpkg.com/lucide-static@latest/icons/sprout.svg" alt="" width="18" height="18"></span>
+        <span class="wordmark"><span class="wordmark-name">JMS-Agroconecta</span><span class="wordmark-descriptor">ANGOLA</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="projectos.html" aria-current="page">Projectos</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+244935250057">+244 935 250 057</a>
+        <a class="btn btn-primary" href="contactos.html">Pedir proposta</a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span class="nav-toggle-line"></span><span class="nav-toggle-line"></span><span class="nav-toggle-line"></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="section section-ground projects-hero" aria-labelledby="projects-hero-title">
+        <p class="eyebrow">PROJECTOS  ·  2012 — 2025</p>
+        <h1 class="hero-title hero-title-dark" id="projects-hero-title">Explorações que passaram da intenção ao resultado.</h1>
+        <p class="lead hero-lead-dark">Uma selecção de explorações onde concebemos o sistema, implantámos a infraestrutura e continuamos a acompanhar a produção. Cada projecto tem um relatório público disponível a pedido.</p>
+      </section>
+
+      <section class="section section-surface projects-gallery" aria-labelledby="gallery-title">
+        <p class="eyebrow">PROJECTOS  ·  8 EXPLORAÇÕES</p>
+        <h2 class="section-title" id="gallery-title">Explorações acompanhadas.</h2>
+        <div class="projects-filters" data-projects-filters aria-label="Filtrar projectos">
+          <button class="filter-chip is-active" type="button" data-project-filter="all" aria-pressed="true">Todos os projectos</button>
+          <button class="filter-chip" type="button" data-project-filter="rega" aria-pressed="false">Rega e drenagem</button>
+          <button class="filter-chip" type="button" data-project-filter="cereais" aria-pressed="false">Cereais</button>
+          <button class="filter-chip" type="button" data-project-filter="horticultura" aria-pressed="false">Horticultura</button>
+          <button class="filter-chip" type="button" data-project-filter="fruticultura" aria-pressed="false">Fruticultura</button>
+          <button class="filter-chip" type="button" data-project-filter="pecuaria" aria-pressed="false">Pecuária integrada</button>
+        </div>
+        <div class="projects-list">
+          <article class="project-card" data-project-category="rega cereais">
+            <img class="project-card-image" src="assets/images/paisagem-estrada-montanhas.png" alt="Regadio de Huambo">
+            <p class="project-card-meta">HUAMBO  ·  2022</p>
+            <h3 class="project-card-title">Regadio de Huambo — 480 ha de arroz</h3>
+            <p class="project-card-desc">480 ha  ·  Arroz irrigado  ·  Rega por gravidade</p>
+          </article>
+          <article class="project-card" data-project-category="cereais">
+            <img class="project-card-image" src="assets/images/plantacao-soja.jpg" alt="Kwanza Sul Cereais">
+            <p class="project-card-meta">KWANZA SUL  ·  2023</p>
+            <h3 class="project-card-title">Kwanza Sul Cereais</h3>
+            <p class="project-card-desc">950 ha  ·  Milho e soja  ·  Sequeiro</p>
+          </article>
+          <article class="project-card" data-project-category="rega cereais">
+            <img class="project-card-image" src="assets/images/campo-mamoeiros.png" alt="Arroz de Moxico">
+            <p class="project-card-meta">MOXICO  ·  2020</p>
+            <h3 class="project-card-title">Arroz de Moxico</h3>
+            <p class="project-card-desc">260 ha  ·  Arroz  ·  Rega por alagamento</p>
+          </article>
+          <article class="project-card" data-project-category="pecuaria">
+            <img class="project-card-image" src="assets/images/rancho-gado.png" alt="Pecuária de Bengo">
+            <p class="project-card-meta">BENGO  ·  2019</p>
+            <h3 class="project-card-title">Pecuária de Bengo</h3>
+            <p class="project-card-desc">640 ha  ·  Pecuária integrada  ·  Pastagem melhorada</p>
+          </article>
+          <article class="project-card" data-project-category="horticultura rega">
+            <img class="project-card-image" src="assets/images/colheita-alface.png" alt="Horticultura de Benguela">
+            <p class="project-card-meta">BENGUELA  ·  2024</p>
+            <h3 class="project-card-title">Horticultura de Benguela</h3>
+            <p class="project-card-desc">120 ha  ·  Tomate e pimento  ·  Gota-a-gota</p>
+          </article>
+          <article class="project-card" data-project-category="fruticultura">
+            <img class="project-card-image" src="assets/images/colheita-laranjas-1.png" alt="Pomar de Malanje">
+            <p class="project-card-meta">MALANJE  ·  2021</p>
+            <h3 class="project-card-title">Pomar de Malanje</h3>
+            <p class="project-card-desc">300 ha  ·  Banana e citrinos</p>
+          </article>
+          <article class="project-card" data-project-category="horticultura">
+            <img class="project-card-image" src="assets/images/colheita-alface-campo.png" alt="Estufas da Luanda">
+            <p class="project-card-meta">LUANDA  ·  2025</p>
+            <h3 class="project-card-title">Estufas da Luanda</h3>
+            <p class="project-card-desc">4 ha  ·  Horticultura protegida</p>
+          </article>
+          <article class="project-card" data-project-category="fruticultura rega">
+            <img class="project-card-image" src="assets/images/corredor-laranjeiras.png" alt="Citrinos de Huíla">
+            <p class="project-card-meta">HUÍLA  ·  2024</p>
+            <h3 class="project-card-title">Citrinos de Huíla</h3>
+            <p class="project-card-desc">1 200 ha  ·  Citrinos  ·  Gota-a-gota</p>
+          </article>
+        </div>
+        <p class="projects-empty" data-projects-empty hidden>Nenhum projecto encontrado para este filtro.</p>
+      </section>
+
+      <section class="section section-surface projects-registry" aria-labelledby="registry-title">
+        <p class="eyebrow">REGISTO DE PROJECTOS</p>
+        <h2 class="section-title" id="registry-title">Últimos trabalhos entregues.</h2>
+        <div class="registry-table-wrap">
+          <div class="registry-table" role="table" aria-label="Registo de projectos">
+            <div class="registry-thead" role="rowgroup">
+              <div class="registry-tr registry-head" role="row">
+                <span role="columnheader">PROJECTO</span><span role="columnheader">PROVÍNCIA</span><span role="columnheader">SERVIÇO</span><span role="columnheader">ÁREA</span><span role="columnheader">ANO</span><span role="columnheader">ESTADO</span>
+              </div>
+            </div>
+            <div class="registry-tbody" role="rowgroup">
+              <div class="registry-tr" role="row"><span role="cell">Regadio de Huambo</span><span role="cell">Huambo</span><span role="cell">Engenharia rural</span><span role="cell">480 ha</span><span role="cell">2022</span><span role="cell">Concluído</span></div>
+              <div class="registry-tr" role="row"><span role="cell">Kwanza Sul Cereais</span><span role="cell">Kwanza Sul</span><span role="cell">Produção agrícola</span><span role="cell">950 ha</span><span role="cell">2023</span><span role="cell">Concluído</span></div>
+              <div class="registry-tr" role="row"><span role="cell">Citrinos de Huíla</span><span role="cell">Huíla</span><span role="cell">Consultoria + Rega</span><span role="cell">1 200 ha</span><span role="cell">2024</span><span role="cell" class="registry-status is-active">Em curso</span></div>
+              <div class="registry-tr" role="row"><span role="cell">Pomar de Malanje</span><span role="cell">Malanje</span><span role="cell">Consultoria agrícola</span><span role="cell">300 ha</span><span role="cell">2021</span><span role="cell">Concluído</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="cta-title">
+        <div>
+          <h2 class="cta-title" id="cta-title">Tem um terreno e uma ideia? Começamos pelo diagnóstico.</h2>
+          <p class="cta-sub">Primeira visita técnica gratuita em Huíla, Lubango. Resposta em 48 horas.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-inverse" href="contactos.html">Marcar diagnóstico <span aria-hidden="true">→</span></a>
+          <p class="cta-whatsapp">ou +244 935 250 057 (WhatsApp)</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><img src="https://unpkg.com/lucide-static@latest/icons/sprout.svg" alt="" width="18" height="18"></span><span class="wordmark"><span class="wordmark-name">JMS-Agroconecta</span><span class="wordmark-descriptor">ANGOLA</span></span></a>
+          <p>Consultoria agrícola, engenharia rural e gestão de explorações. Trabalhamos com produtores, cooperativas e investidores em Angola.</p>
+          <p><a href="mailto:a@agroconect.farm">a@agroconect.farm</a></p>
+        </div>
+        <nav class="footer-col" aria-label="Serviços"><h2 class="footer-title">SERVIÇOS</h2><ul class="footer-list"><li>Consultoria agrícola</li><li>Engenharia rural</li><li>Produção agrícola</li><li>Estudos agrícolas</li><li>Gestão de propriedades</li><li>Agronegócio</li></ul></nav>
+        <nav class="footer-col" aria-label="Empresa"><h2 class="footer-title">EMPRESA</h2><ul class="footer-list"><li><a href="projectos.html">Projectos</a></li><li><span>Carreiras</span></li><li><a href="contactos.html">Contactos</a></li></ul></nav>
+        <div class="footer-col"><h2 class="footer-title">SEDE</h2><ul class="footer-list"><li>Huíla, Lubango, Angola</li><li><a href="tel:+244935250057">+244 935 250 057</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 JMS-Agroconecta  ·  NIF 5003777669</span><span>Política de privacidade  ·  Termos de serviço</span></div>
+    </footer>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
